@@ -1,0 +1,39 @@
+---
+pid: 36852
+cwd: "C:\\Users\\shubk\\AppData\\Local\\Programs\\cursor\\repo-architecture-navigator"
+command: "npm run build"
+started_at: 2026-04-18T08:43:39.025Z
+running_for_ms: 32185    
+---
+
+> repo-architecture-navigator@0.1.0 build
+> next build
+
+▲ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 2.4s ...
+  Collecting page data using 6 workers ...
+  Generating static pages using 6 workers (0/5) ...
+  Generating static pages using 6 workers (1/5) 
+  Generating static pages using 6 workers (2/5) 
+  Generating static pages using 6 workers (3/5) 
+✓ Generating static pages using 6 workers (5/5) in 935ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ○ /dashboard
+
+
+○  (Static)  prerendered as static content
+
+
+---
+exit_code: 0
+elapsed_ms: 35720
+ended_at: 2026-04-18T08:44:14.745Z
+---

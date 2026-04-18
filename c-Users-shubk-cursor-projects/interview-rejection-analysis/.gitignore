@@ -1,0 +1,17 @@
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Backend
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/storage/
+backend/.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,39 @@
+---
+pid: 1568
+cwd: "C:\\Users\\shubk\\AppData\\Local\\Programs\\cursor\\repo-architecture-navigator"
+command: "npm run build"
+started_at: 2026-04-18T08:42:49.458Z
+running_for_ms: 39480    
+---
+
+> repo-architecture-navigator@0.1.0 build
+> next build
+
+▲ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.7s
+  Running TypeScript ...
+  Finished TypeScript in 3.2s ...
+  Collecting page data using 6 workers ...
+  Generating static pages using 6 workers (0/5) ...
+⨯ useSearchParams() should be wrapped in a suspense boundary at page "/dashboard". Read more: https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+    at S (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\.next\server\chunks\ssr\_0ue_i7r._.js:2:2692)
+    at r (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\.next\server\chunks\ssr\_0ue_i7r._.js:4:6760)
+    at C:\Users\shubk\.cursor\projects\repo-architecture-navigator\.next\server\chunks\ssr\_0ue_i7r._.js:5:5672
+    at an (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:84267)
+    at ai (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86086)
+    at ai (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:104615)
+    at al (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107860)
+    at ao (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:105275)
+    at am (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:112789)
+    at au (C:\Users\shubk\.cursor\projects\repo-architecture-navigator\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109892)
+Error occurred prerendering page "/dashboard". Read more: https://nextjs.org/docs/messages/prerender-error
+Export encountered an error on /dashboard/page: /dashboard, exiting the build.
+⨯ Next.js build worker exited with code: 1 and signal: null
+
+---
+exit_code: 1
+elapsed_ms: 43347
+ended_at: 2026-04-18T08:43:32.805Z
+---

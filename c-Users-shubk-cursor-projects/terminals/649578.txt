@@ -1,0 +1,20 @@
+---
+pid: 39888
+cwd: "C:\\Users\\shubk\\AppData\\Local\\Programs\\cursor\\repo-architecture-navigator"
+command: "npm install bootstrap"
+started_at: 2026-04-18T08:09:32.931Z
+running_for_ms: 31704    
+---
+
+added 52 packages, removed 30 packages, changed 2 packages, and audited 396 packages in 9s
+
+162 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+---
+exit_code: 0
+elapsed_ms: 33835
+ended_at: 2026-04-18T08:10:06.766Z
+---

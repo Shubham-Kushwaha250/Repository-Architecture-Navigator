@@ -1,0 +1,25 @@
+---
+pid: 26836
+cwd: "c:\\Users\\shubk\\.cursor\\projects"
+command: "Set-Location \"c:\\Users\\shubk\\.cursor\\projects\\c-Users-shubk-cursor-projects\\interview-rejection-analysis\\frontend\"; npm install"
+started_at: 2026-04-18T06:21:38.787Z
+running_for_ms: 94740    
+---
+
+added 357 packages, and audited 358 packages in 54s
+
+156 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm notice
+npm notice New minor version of npm available! 11.5.1 -> 11.12.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+npm notice To update run: npm install -g npm@11.12.1
+npm notice
+
+---
+exit_code: 0
+elapsed_ms: 96946
+ended_at: 2026-04-18T06:23:15.733Z
+---

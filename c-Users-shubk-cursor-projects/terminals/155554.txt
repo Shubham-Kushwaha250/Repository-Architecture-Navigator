@@ -1,0 +1,13 @@
+---
+pid: 35952
+cwd: "C:\\Users\\shubk\\AppData\\Local\\Programs\\cursor\\repo-architecture-navigator\\backend"
+command: "python -m venv .venv"
+started_at: 2026-04-18T08:37:12.007Z
+running_for_ms: 40036    
+---
+
+---
+exit_code: 0
+elapsed_ms: 42613
+ended_at: 2026-04-18T08:37:54.620Z
+---

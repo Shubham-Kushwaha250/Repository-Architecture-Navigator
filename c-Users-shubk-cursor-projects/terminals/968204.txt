@@ -1,0 +1,13 @@
+---
+pid: 18752
+cwd: "C:\\Users\\shubk\\.cursor\\projects\\c-Users-shubk-cursor-projects\\interview-rejection-analysis\\backend"
+command: "Start-Sleep -Seconds 15"
+started_at: 2026-04-18T06:22:39.878Z
+running_for_ms: 39596    
+---
+
+---
+exit_code: 0
+elapsed_ms: 43494
+ended_at: 2026-04-18T06:23:23.372Z
+---
